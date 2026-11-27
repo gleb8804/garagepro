@@ -1,0 +1,10 @@
+{
+  "name":"GaragePro — Автосервис",
+  "short_name":"GaragePro",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#0c111b",
+  "theme_color":"#0c111b",
+  "description":"Управление автосервисом",
+  "icons":[]
+}
